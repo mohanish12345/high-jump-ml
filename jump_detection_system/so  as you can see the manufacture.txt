@@ -1,0 +1,13 @@
+so  as you can see the manufacture creates aa new nft token and print the qr on the  drug batch 
+
+the during shipping the iot scrip will run and generating data and then the backend aggrates the data and update the  IPFS file for that batch 
+
+
+ A Pharmacy/distributor receives the
+ shipment and scans the QR code with the
+ app
+ The QR code contains a link to the app
+ with the tokenId
+ The app prompts them to connect their
+ wallet and the NFT is transferred to the
+ pharmacy’s wallet addres
